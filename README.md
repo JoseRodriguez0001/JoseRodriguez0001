@@ -53,57 +53,6 @@ Soy un **desarrollador backend** enfocado en crear APIs escalables, seguras y ef
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 
----
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=JoseRodriguez0001&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoseRodriguez0001&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<div align="center">
-  
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JoseRodriguez0001&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-</div>
-
-### 📈 Resumen de Actividad
-
-| Indicador | Valor |
-|-----------|-------|
-| 🔥 Commits este año | ![Commits](https://img.shields.io/github/commit-activity/y/JoseRodriguez0001/JoseRodriguez0001?style=flat-square&color=green) |
-| 💻 Lenguajes principales | Java, SQL, Python |
-| 📦 Repositorios públicos | ![Repos](https://img.shields.io/badge/dynamic/json?color=blue&label=repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FJoseRodriguez0001) |
-| ⭐ Estrellas totales | ![Stars](https://img.shields.io/github/stars/JoseRodriguez0001?style=flat-square&color=yellow) |
-
----
-
-## 🚀 Proyectos Destacados
-
-### 🚍 API de Gestión de Buses Intermunicipales
-
-**Stack Tecnológico:**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=spring-security)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=json-web-tokens)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker)
-
-**Características principales:**
-- ✅ **CRUD completo** de buses, rutas, conductores y reservas
-- 🔐 **Autenticación y autorización** con JWT y Spring Security
-- ✔️ **Validaciones robustas** de datos de entrada
-- 🧠 **Lógica de disponibilidad** de asientos en tiempo real
-- 🏗️ **Arquitectura en capas** (Controller, Service, Repository)
-- 🐳 **Containerización** con Docker para despliegue
-- 🧪 **Testing** con JUnit y Mockito
-
----
-
 ## 📚 Certificaciones y Formación
 
 🎓 **Educación:**
@@ -113,19 +62,6 @@ Soy un **desarrollador backend** enfocado en crear APIs escalables, seguras y ef
 - **Curso de MySQL** - SENA
 - **Curso de Análisis de Datos + IA** - Crack The Code
 
----
-
-## 📫 Contacto
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JoseRodriguez0001)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-alejo-r-r/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josevelovita02@gmail.com)
-
-</div>
-
----
 
 <div align="center">
 
