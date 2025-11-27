@@ -1,6 +1,6 @@
 <div align="center">
   
-# 👨‍💻 José Alejo Rodríguez
+# 👨‍💻 José Rodríguez
 
 ### Backend Developer | Ingeniería de Sistemas
 
