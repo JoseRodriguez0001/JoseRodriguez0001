@@ -53,22 +53,5 @@ Soy un **desarrollador backend** enfocado en crear APIs escalables, seguras y ef
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 
-## 📚 Certificaciones y Formación
-
-🎓 **Educación:**
-- **Ingeniería de Sistemas** - Universidad del Magdalena *(En curso)*
-
-📜 **Certificaciones:**
-- **Curso de MySQL** - SENA
-- **Curso de Análisis de Datos + IA** - Crack The Code
 
 
-<div align="center">
-
-### 💭 *"El código limpio no se escribe siguiendo un conjunto de reglas. No te conviertes en un artesano de software al aprender una lista de heurísticas. El profesionalismo y la artesanía provienen de valores y disciplina."* - Robert C. Martin
-
-**¡Gracias por visitar mi perfil!** ⭐
-
-![Profile Views](https://komarev.com/ghpvc/?username=JoseRodriguez0001&color=blueviolet&style=for-the-badge)
-
-</div>
